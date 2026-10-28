@@ -1,5 +1,11 @@
 # Changes in this fork
 
+## Unreleased
+
+- The HTJ2K transfer syntaxes (`1.2.840.10008.1.2.4.201` to `.205`) are in
+  the uid list, so `uid.Lookup` names them. How they are read and written is
+  unchanged: explicit VR little endian, and `.205` deflated.
+
 ## v1.1.1-travv.1 (from upstream v1.1.0)
 
 Parsing malformed input is bounded: memory follows the bytes the input holds,
